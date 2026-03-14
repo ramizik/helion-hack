@@ -18,12 +18,12 @@ SHAPE_CONFIGS: dict[tuple, helion.Config] = {
     (1, 256, 256, 3): _DEFAULT,
     (1, 128, 64, 8): _DEFAULT,
     (4, 64, 128, 4): _DEFAULT,
-    # Benchmark shapes
-    (1, 768, 512, 4): _TUNED,
-    (1, 768, 2048, 4): _TUNED,
-    (1, 1536, 2048, 4): _TUNED,
-    (1, 2560, 2048, 4): _TUNED,
-    (1, 2560, 4096, 4): _TUNED,
+    # Benchmark shapes (using _DEFAULT to avoid compilation timeout on KernelBot)
+    (1, 768, 512, 4): _DEFAULT,
+    (1, 768, 2048, 4): _DEFAULT,
+    (1, 1536, 2048, 4): _DEFAULT,
+    (1, 2560, 2048, 4): _DEFAULT,
+    (1, 2560, 4096, 4): _DEFAULT,
 }
 
 
