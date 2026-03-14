@@ -36,3 +36,4 @@ docs/
 documentation/
 .claude/settings.local.json
 CLAUDE.md
+.venv/
