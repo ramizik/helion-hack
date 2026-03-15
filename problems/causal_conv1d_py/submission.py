@@ -64,7 +64,10 @@ def custom_kernel(data: input_t) -> output_t:
     x, weight, bias = data
     B, D, S = x.shape
     W = weight.shape[1]
-    kernel = _KERNELS[(B, D, S, W)]
+    shape = (B, D, S, W)
+    if shape not in _KERNELS:
+        _KERNELS[shape] = _make_kernel(_TUNED)
+    kernel = _KERNELS[shape]
     pad_zeros = torch.zeros(B, D, W - 1, dtype=x.dtype, device=x.device)
     padded = torch.cat([pad_zeros, x], dim=2)
     return kernel(padded, weight, bias)

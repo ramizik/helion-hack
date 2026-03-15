@@ -87,5 +87,8 @@ def custom_kernel(data: input_t) -> output_t:
     k, w, u, g = data
     B, T, H, K = k.shape
     V = u.shape[-1]
-    kernel = _KERNELS[(B, T, H, K, V)]
+    shape = (B, T, H, K, V)
+    if shape not in _KERNELS:
+        _KERNELS[shape] = _make_kernel(_TUNED)
+    kernel = _KERNELS[shape]
     return kernel(k, w, u, g)
