@@ -1,5 +1,11 @@
 # Helion Hackathon Kernels
 
+https://www.gpumode.com/leaderboard/770?tab=rankings
+https://www.gpumode.com/leaderboard/769?tab=rankings
+https://www.gpumode.com/leaderboard/768?tab=rankings
+https://www.gpumode.com/leaderboard/766?tab=rankings
+
+
 High-performance GPU kernels built with [Helion](https://github.com/pytorch-labs/helion) (Python DSL on top of Triton/PyTorch) for the PyTorch Helion Hackathon.
 
 ## Goal
